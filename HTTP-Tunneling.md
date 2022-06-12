@@ -1,4 +1,5 @@
-Disable the dashboard by commenting or removing these lines in frps.ini
+## Disable dashboard
+1. Disable the dashboard by commenting or removing these lines in frps.ini
 
 ```ini
 # frp dashboard
@@ -8,6 +9,8 @@ Disable the dashboard by commenting or removing these lines in frps.ini
 #dashboard_pwd = {{ .Envs.FRP_DASH_PWD }}
 #enable_prometheus = true
 ```
+
+2. Remove dashboard environment variables. `fly secrets set -a app-name FRP_DASH_USER= FRP_DASH_PWD=`
 
 ## TLS termination at fly.io
 If you want fly.io to handle TLS and certificates for you.
