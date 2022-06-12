@@ -19,7 +19,8 @@ vhost_http_port  = 8080
 ```
 
 ## TLS passthrough
-If you want your server to handle TLS and certificates so that the connection is end to end encrypted and you manage the certificates at your server.
+If you want your server to handle TLS and certificates so that the connection is end-to-end encrypted and you manage the certificates at your server.
+Take note that you will lose fly.io's HTTP level load balancing and instead use TCP level load balancing.
 
 1. Comment or remove these lines in fly.toml
 
