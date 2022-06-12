@@ -18,7 +18,7 @@ If you want fly.io to handle TLS and certificates for you.
 1. Add these lines in frps.ini
 
 ```ini
-vhost_http_port  = 8080
+vhost_http_port = 8080
 ```
 
 ## TLS passthrough
@@ -86,6 +86,6 @@ Take note that you will lose fly.io's HTTP level load balancing and instead use 
 3. Add these lines in frps.ini
 
 ```ini
-vhost_http_port  = 8080
+vhost_http_port = 8080
 vhost_https_port = 8081
 ```
