@@ -14,6 +14,19 @@ If you are having problems with KCP connection in frps like if your firewall blo
 #
 #  [[services.ports]]
 #    port = 7000
+
+# frp XTCP P2P (requires bind_addr = fly-global-services in frps.ini)
+#[[services]]
+#  internal_port = 7001
+#  protocol = "udp"
+#
+#  [services.concurrency]
+#    hard_limit = 25
+#    soft_limit = 20
+#    type = "connections"
+#
+#  [[services.ports]]
+#    port = 7001
 ```
 
 2. Uncomment these lines in fly.toml
@@ -43,6 +56,8 @@ If you are having problems with KCP connection in frps like if your firewall blo
 # frp KCP connection
 #bind_addr = fly-global-services
 #kcp_bind_port = 7000
+# frp XTCP P2P connection
+#bind_udp_port = 7001
 ```
 
 4. Uncomment these lines in frps.ini
