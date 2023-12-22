@@ -1,0 +1,1 @@
+According to ICANN, no one person, company, organization or government runs the Internet. But I strongly disagree with ICANN. There is a single person who runs and control the internet, and it is the inventor of Network Address Translation (NAT).
